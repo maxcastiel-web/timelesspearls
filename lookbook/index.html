@@ -334,7 +334,10 @@ const P = [
  rows:[["Sterling silver","2 ct total",650,67710415339705]],art:{type:"mstuds",r:40}},
 {cat:"lumiere",name:"Silverado",sub:"Moissanite Dangle Earrings · 2 ct",kick:"LUMIÈRE · Moissanite · Sterling silver",
  desc:"A 1-carat round brilliant moissanite in each earring (2 carats the pair) in a six-prong setting, on sterling silver hooks.",
- rows:[["Sterling silver","2 ct total",650,67710415405241]],art:{type:"drops",parts:["hook","link","facet:18"],tint:"white"}}
+ rows:[["Sterling silver","2 ct total",650,67710415405241]],art:{type:"drops",parts:["hook","link","facet:18"],tint:"white"}},
+{"cat": "lumiere", "name": "Éternelle", "sub": "Moissanite Tennis Bracelet", "kick": "New · LUMIÈRE · Moissanite · 18k white gold finish", "isNew": true, "desc": "An uninterrupted line of LUMIÈRE lab-grown moissanite in 925 sterling silver with an 18-carat white gold finish. Pure elegance, beautifully understated.", "rows": [["17 cm", null, 695, 68798663852217], ["18 cm", null, 695, 68798663884985]], "art": {"type": "mstuds", "r": 40}},
+{"cat": "lumiere", "name": "Éternelle & El Dorado", "sub": "Tennis Bracelet & Stud Earrings", "kick": "New · LUMIÈRE · Moissanite set", "isNew": true, "desc": "Éternelle tennis bracelet with El Dorado studs. Earrings: 2 carats total, 1 carat per earring.", "rows": [["17 cm", null, 895, 68798689509561], ["18 cm", null, 895, 68798689542329]], "art": {"type": "mstuds", "r": 40}, "note": "Separately <em>₪1,345</em>"},
+{"cat": "lumiere", "name": "Éternelle & Silverado", "sub": "Tennis Bracelet & Dangle Earrings", "kick": "New · LUMIÈRE · Moissanite set", "isNew": true, "desc": "Éternelle tennis bracelet with Silverado dangles. Earrings: 2 carats total, 1 carat per earring.", "rows": [["17 cm", null, 895, 68798689575097], ["18 cm", null, 895, 68798689607865]], "art": {"type": "mstuds", "r": 40}, "note": "Separately <em>₪1,345</em>"}
 ];
 
 /* ===================== DRAWING ===================== */
@@ -497,7 +500,7 @@ const PHOTOS={
 "Solar & Tri-Star":["solar-tristar-set"],"Solaray Set":["solaray-set-gold","solaray-set-silver-grey"],
 "Venus Set":["venus-set-gold-photo"],
 "Aqua|Teardrop Pearl Earrings":["aqua-earrings-white","aqua-earrings-mauve"],"Aqua|Double Teardrop Pearl Necklace":["aqua-necklace"],
-"Aqua Set":["aqua-set"],"Aqua & Vivienne":["aqua-vivienne-set"],"Aqua & Estelle":["aqua-estelle-set"],"Aqua & Tri-Star":["aqua-tristar-set"],"Aqua & Lunaire":["aqua-lunaire-set"],"El Dorado":["eldorado-front"],"Silverado":["silverado-front"]};
+"Aqua Set":["aqua-set"],"Aqua & Vivienne":["aqua-vivienne-set"],"Aqua & Estelle":["aqua-estelle-set"],"Aqua & Tri-Star":["aqua-tristar-set"],"Aqua & Lunaire":["aqua-lunaire-set"],"El Dorado":["eldorado-front"],"Silverado":["silverado-front"],"Éternelle":["eternelle-bracelet","eternelle-giftbox"],"Éternelle & El Dorado":["eternelle-eldorado-set","eternelle-eldorado-giftbox"],"Éternelle & Silverado":["eternelle-silverado-set","eternelle-silverado-giftbox"]};
 function photosFor(p){return PHOTOS[p.name+"|"+p.sub]||PHOTOS[p.name]||null;}
 function photoBlock(p){const ph=photosFor(p);if(!ph)return null;
   return `<div class="photos n${ph.length}">${ph.map(f=>`<div class="ph"><img src="photos/${f}.jpg" alt="${p.name} ${p.sub}" loading="eager" decoding="async"></div>`).join("")}</div>`;}
