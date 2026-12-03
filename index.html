@@ -118,6 +118,17 @@
   .thumbs button.main{background-size:contain}
   .thumbs button.on{border-color:var(--ink)}
   .product .frame img.extra{padding:0 !important;object-fit:cover;mix-blend-mode:normal}
+  .vchips{position:absolute;left:8px;right:8px;bottom:8px;z-index:3;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+  .vchip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.94);border:1.5px solid var(--line);border-radius:999px;padding:5px 11px 5px 6px;font-family:var(--sans);font-size:12px;font-weight:600;color:var(--ink);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.08);transition:.2s;line-height:1.1}
+  .vchip i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px #cfc8bb;flex-shrink:0}
+  .vchip:hover{border-color:var(--ink)}
+  .vchip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .vchip.on i{box-shadow:0 0 0 1.5px #fff}
+  .vchip[data-soldout]{opacity:.55;text-decoration:line-through}
+  .vcount{position:absolute;top:10px;right:10px;z-index:2;background:#fff;border:1px solid var(--line);font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;color:var(--ink)}
+  .product .frame.has-chips img{padding-bottom:16%}
+  .swatches.multi{display:none}
+  @media(max-width:600px){.vchip{font-size:10.5px;padding:4px 8px 4px 5px;gap:4px}.vchip i{width:11px;height:11px}.vchips{left:4px;right:4px;bottom:5px;gap:4px}}
   .sw{width:22px;height:22px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 0 0 1px #cfc8bb;cursor:pointer}
   .sw.on{box-shadow:0 0 0 2px var(--ink)}
   .sw[data-soldout]{position:relative;opacity:.55}
@@ -707,8 +718,8 @@
           <div class="price" data-price="435">₪435</div>
           <div class="swatches">
             <button class="sw on" style="--c:#f2efe9" data-variant="49161475457209" data-img="images/estelle-tristar-white.jpg" aria-label="White"></button>
-            <button class="sw" style="--c:#24407a" data-variant="49161475522745" data-img="images/estelle-tristar-sapphire.jpg" aria-label="White and sapphire"></button>
-            <button class="sw" style="--c:#6d717b" data-variant="49161475489977" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/tristar-2-grey.png?width=700" aria-label="Tahitian Grey Color"></button>
+            <button class="sw" style="--c:#24407a" data-variant="49161475522745" data-img="images/estelle-tristar-sapphire.jpg" aria-label="White &amp; Sapphire"></button>
+            <button class="sw" style="--c:#6d717b" data-variant="49161475489977" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/tristar-2-grey.png?width=700" aria-label="Tahitian Grey"></button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -724,7 +735,7 @@
           <div class="price" data-price="740" data-was="795">₪740</div>
           <div class="swatches">
             <button class="sw on" style="--c:#d6b56b" data-variant="50506323886265" data-img="images/solaray-set-gold.jpg" aria-label="Gold"></button>
-            <button class="sw" style="--c:#6d717b" data-variant="50506323919033" data-img="images/solaray-set-silver-grey.jpg" aria-label="Silver grey"></button>
+            <button class="sw" style="--c:#6d717b" data-variant="50506323919033" data-img="images/solaray-set-silver-grey.jpg" aria-label="Silver &amp; Grey"></button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -740,7 +751,7 @@
           <div class="price" data-price="470">₪470</div>
           <div class="swatches">
             <button class="sw on" style="--c:#d6b56b" data-variant="49161475752121" data-img="images/solar-pendant-gold.jpg" aria-label="Gold"></button>
-            <button class="sw" style="--c:#6d717b" data-variant="49161475784889" data-img="images/solar-pendant-silver-grey.jpg" aria-label="Silver grey"></button>
+            <button class="sw" style="--c:#6d717b" data-variant="49161475784889" data-img="images/solar-pendant-silver-grey.jpg" aria-label="Silver &amp; Grey"></button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -1539,6 +1550,24 @@
         setTimeout(function(){ img.src = b.dataset.img; img.onload = function(){ img.style.opacity = 1; }; }, 200);
       });
     });
+  });
+  // colour options shown on the product photo as labelled buttons
+  document.querySelectorAll('.product').forEach(function(p){
+    var sws=p.querySelectorAll('.swatches .sw'), fr=p.querySelector('.frame');
+    if(sws.length<2||!fr) return;
+    sws[0].parentNode.classList.add('multi'); fr.classList.add('has-chips');
+    var badge=document.createElement('span'); badge.className='vcount'; badge.textContent=sws.length+' colours'; fr.appendChild(badge);
+    var box=document.createElement('div'); box.className='vchips'; box.setAttribute('role','group'); box.setAttribute('aria-label','Choose colour');
+    sws.forEach(function(sw){
+      var c=document.createElement('button'); c.type='button'; c.className='vchip';
+      c.style.setProperty('--c',sw.style.getPropertyValue('--c'));
+      c.innerHTML='<i></i>'; c.appendChild(document.createTextNode(sw.getAttribute('aria-label')||''));
+      c.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();sw.click();});
+      function sync(){c.classList.toggle('on',sw.classList.contains('on'));if(sw.hasAttribute('data-soldout'))c.setAttribute('data-soldout','');else c.removeAttribute('data-soldout');c.setAttribute('aria-pressed',sw.classList.contains('on'));}
+      sync(); new MutationObserver(sync).observe(sw,{attributes:true,attributeFilter:['class','data-soldout']});
+      box.appendChild(c);
+    });
+    fr.appendChild(box);
   });
   var toast = document.getElementById('toast');
   document.querySelectorAll('[data-code]').forEach(function(b){
