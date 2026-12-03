@@ -117,7 +117,7 @@
   .product .price s{font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:400;margin-left:6px}
   .swatches{display:flex;gap:8px;margin-top:8px}
   .thumbs{display:flex;gap:6px;margin:-4px 0 10px}
-  .thumbs button{flex:1;aspect-ratio:1/1;padding:0;border:1.5px solid var(--line);background:var(--soft) center/cover no-repeat;cursor:pointer;transition:border-color .2s}
+  .thumbs button{flex:0 0 calc((100% - 18px)/4);aspect-ratio:1/1;padding:0;border:1.5px solid var(--line);background:var(--soft) center/cover no-repeat;cursor:pointer;transition:border-color .2s}
   .thumbs button.main{background-size:contain}
   .thumbs button.on{border-color:var(--ink)}
   .product .frame img.extra{padding:0 !important;object-fit:cover;mix-blend-mode:normal}
@@ -1647,11 +1647,9 @@
   (function(){var H={bracelets:'bracelets',lumiere:'moissanite',moissanite:'moissanite',earrings:'earrings',necklaces:'necklaces',sets:'sets'};
     function go(){var f=H[(location.hash||'').slice(1)];if(f){showCat(f);var sh=document.getElementById('shop');if(sh)setTimeout(function(){sh.scrollIntoView();},50);}}
     go();window.addEventListener('hashchange',go);})();
-  // product photo gallery: product photo + gift box, pearl in shell, pearl grading
+  // product photo gallery: product photo + gift box
   var EXTRA=[
-    ['https://cdn.shopify.com/s/files/1/0791/6050/8601/files/maison-perle-navy-gift-box_b380c8ca-1a85-47f8-a5b2-b79fe82bb42e.png?v=1786957674','Signature gift box'],
-    ['https://cdn.shopify.com/s/files/1/0791/6050/8601/files/story-oyster.png?v=1790232648','Natural pearl in its shell'],
-    ['https://cdn.shopify.com/s/files/1/0791/6050/8601/files/story-grading.png?v=1790232652','Pearls being hand-selected and graded']
+    ['https://cdn.shopify.com/s/files/1/0791/6050/8601/files/maison-perle-navy-gift-box_b380c8ca-1a85-47f8-a5b2-b79fe82bb42e.png?v=1786957674','Signature gift box']
   ];
   document.querySelectorAll('#shop .grid .product').forEach(function(p){
     var fr=p.querySelector('.frame'), img=fr.querySelector('img'); if(!img) return;
