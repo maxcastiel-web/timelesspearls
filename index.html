@@ -382,7 +382,7 @@
       <a href="#upcoming">Upcoming Collection</a>
       <a href="#contact">Contact</a>
     </div>
-    <div class="icons">
+    <div class="icons" data-lang-slot>
       <a href="#upcoming" class="lb-ico" aria-label="Upcoming Collection"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16v4M17 18h4"/></svg></a>
       <a href="#lookbook" class="lb-ico" aria-label="Lookbook"><svg viewBox="0 0 24 24"><path d="M12 7c-2-1.5-5-2-8.5-1.5v12.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5.5C17 5 14 5.5 12 7z"/><path d="M12 7v12.5"/></svg></a>
       <a href="#shop" aria-label="Search the collection"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a>
@@ -1699,7 +1699,7 @@
     fr.addEventListener('click',function(){ if(!window.matchMedia('(hover:hover)').matches) show(!showing); });
     fr.style.cursor='pointer';
   });
-  document.querySelectorAll('[data-open]').forEach(function(a){ a.addEventListener('click',function(){ var t=a.dataset.open==='care'?'Pearl care':'About us'; document.querySelectorAll('#info summary').forEach(function(sm){ if(sm.textContent.trim()===t) sm.parentNode.open=true; }); }); });
+  document.querySelectorAll('[data-open]').forEach(function(a){ a.addEventListener('click',function(){ var t=a.dataset.open==='care'?'Pearl care':'About us'; if(window.TPi18n)t=TPi18n.t(t); document.querySelectorAll('#info summary').forEach(function(sm){ if(sm.textContent.trim()===t) sm.parentNode.open=true; }); }); });
   // VIP Circle: real sign-up (saved in Shopify as an email subscriber) + free-delivery pop-up
   (function(){
     var vip=document.getElementById('vip'); if(!vip) return;
@@ -1764,5 +1764,6 @@
   })();
   if(typeof applyAll==='function') applyAll();
 </script>
+<script src="i18n/i18n.js"></script>
 </body>
 </html>

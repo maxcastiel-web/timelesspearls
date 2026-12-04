@@ -42,7 +42,7 @@
   .colour .req a{color:var(--gold)}
   .band{background:var(--cream)}
   table{width:100%;border-collapse:collapse;background:#fff}
-  th{text-align:left;padding:14px 18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;border-bottom:2px solid var(--gold-l)}
+  th{text-align:start;padding:14px 18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;border-bottom:2px solid var(--gold-l)}
   td{padding:14px 18px;border-bottom:1px solid var(--line);font-size:15px}
   td:first-child{font-family:var(--serif);font-size:20px;font-weight:600;width:42%}
   td a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold-l)}
@@ -65,6 +65,7 @@
 <header><nav>
   <a href="../" class="brand" aria-label="Timeless Pearls home"><img src="../images/logo-timeless-pearls.png" alt="Timeless Pearls .shop"></a>
   <div class="links"><a href="../#shop">Shop</a><a href="../#necklaces" >Necklaces</a><a href="../#earrings">Earrings</a><a href="../lookbook/">Lookbook</a><a href="#contact">Contact</a></div>
+  <div data-lang-slot></div>
 </nav></header>
 
 <section class="hero">
@@ -122,5 +123,6 @@
   <div>© <span id="yr"></span> Timeless Pearls · <a href="../">timelesspearls.shop</a></div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="../i18n/i18n.js"></script>
 </body>
 </html>
