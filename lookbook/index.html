@@ -515,7 +515,7 @@ const PHOTOS={
 "Aqua Set":["aqua-set"],"Aqua & Vivienne":["aqua-vivienne-set"],"Aqua & Estelle":["aqua-estelle-set"],"Aqua & Tri-Star":["aqua-tristar-set"],"Aqua & Lunaire":["aqua-lunaire-set"],"El Dorado":["eldorado-front"],"Coronado":["coronado"],"Silverado":["silverado-front"],"Éternelle":["eternelle-bracelet","eternelle-giftbox"],"Éternelle & El Dorado":["eternelle-eldorado-set","eternelle-eldorado-giftbox"],"Éternelle & Silverado":["eternelle-silverado-set","eternelle-silverado-giftbox"]};
 function photosFor(p){return PHOTOS[p.name+"|"+p.sub]||PHOTOS[p.name]||null;}
 function photoBlock(p){const ph=photosFor(p);if(!ph)return null;
-  return `<div class="photos n${ph.length}">${ph.map(f=>`<div class="ph"><img src="photos/${f}.jpg" alt="${p.name} ${p.sub}" loading="eager" decoding="async"></div>`).join("")}</div>`;}
+  return `<div class="photos n${ph.length}">${ph.map(f=>`<div class="ph"><img src="photos/${f}.jpg" alt="${p.name} ${p.sub}" loading="lazy" decoding="async"></div>`).join("")}</div>`;}
 
 const SHOP="https://maisonperle.store";
 const buy=id=>`${SHOP}/cart/${id}:1`;
@@ -667,7 +667,7 @@ for(let k=0;k<N;k++){
 }
 document.querySelectorAll("[data-pg]").forEach(el=>el.textContent=tocMap[el.dataset.pg]);
 let t=0,side="R",single=false,scale=1;
-function zs(){leaves.forEach((L,i)=>{if(!L.dataset.flip)L.style.zIndex=i<t?i+1:N-i;});}
+function zs(){leaves.forEach((L,i)=>{if(!L.dataset.flip)L.style.zIndex=i<t?i+1:N-i;L.style.display=(i>=t-1&&i<=t)?"":"none";});}
 function layout(){
   single=window.innerWidth<760;
   const availW=stage.clientWidth,availH=stage.clientHeight;
