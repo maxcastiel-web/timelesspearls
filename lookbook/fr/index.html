@@ -1,4 +1,5 @@
-<!doctype html><html lang="fr"><head><title>Lookbook · Timeless Pearls &amp; Maison Perle (FR)</title><meta charset=utf8><meta property="og:type" content="website"><meta property="og:title" content="Lookbook · Maison Perle & Timeless Pearls"><meta property="og:description" content="Feuilletez toute la collection avec les prix : perles, ÉCLAT et moissanite LUMIÈRE."><meta property="og:url" content="https://timelesspearls.shop/lookbook/fr/"><meta property="og:image" content="https://timelesspearls.shop/lookbook/fr/og-cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="fr_FR"><meta name="description" content="Feuilletez toute la collection avec les prix : perles, ÉCLAT et moissanite LUMIÈRE."><meta name="twitter:card" content="summary_large_image"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="fr"><head><title>Lookbook · Timeless Pearls &amp; Maison Perle (FR)</title><meta charset=utf8><meta property="og:type" content="website"><meta property="og:title" content="Lookbook · Maison Perle & Timeless Pearls"><meta property="og:description" content="Feuilletez toute la collection avec les prix : perles, ÉCLAT et moissanite LUMIÈRE."><meta property="og:url" content="https://timelesspearls.shop/lookbook/fr/"><meta property="og:image" content="https://timelesspearls.shop/lookbook/fr/og-cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="fr_FR"><meta name="description" content="Feuilletez toute la collection avec les prix : perles, ÉCLAT et moissanite LUMIÈRE."><meta name="twitter:card" content="summary_large_image"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}#mus{min-width:40px;font-size:15px}#mus.off{opacity:.45;text-decoration:line-through}
+</style></head><body>
 <title>Timeless Pearls Lookbook</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -177,6 +178,7 @@ body.forpdf .dlbtn,body.forpdf .buy,body.forpdf .howbuy{display:none}
     <button id="toc" aria-label="Aller au sommaire">Sommaire</button>
     <span class="count" id="count" aria-live="polite"></span>
     <button id="next" aria-label="Page suivante">Suiv. ›</button>
+    <button id="mus" aria-label="Musique de fond on/off" title="Musique de fond on/off">♪</button>
   </div>
   <div class="hint">Touchez les bords de la page, balayez ou utilisez les flèches pour tourner les pages</div>
 </div>
@@ -198,9 +200,9 @@ const METAL = {silver:{s:"#959CA8",f:"#C3C8CF"},gold:{s:"#B08A47",f:"#D7B676"}};
 const CHAPTERS = [
  {key:"studs",title:"Clous d’oreilles",intro:"La perle à l’oreille : des clous classiques en cinq couleurs naturelles, du plus délicat au Grande, certains rehaussés de pierres ÉCLAT.",art:{type:"studs",items:[{tint:"white"}],r:52}},
  {key:"drops",title:"Boucles pendantes",intro:"Des perles qui bougent avec vous : pendants courts et longs, créoles et gouttes, en argent sterling.",art:{type:"drops",parts:["hook","link","gem:5","link","tear:20"],tint:"white",single:true}},
- {key:"pendants",title:"Pendentifs &amp; colliers",intro:"Une perle unique sur une chaîne fine, le collier Venus et le nouveau sautoir Aqua à deux perles en goutte.",art:{type:"pendant",parts:["gem:6","link","tear:22"],tint:"white",metal:"gold"}},
+ {key:"pendants",title:"Pendentifs &amp; colliers",intro:"Une perle unique sur une chaîne fine, le collier Venus et le nouveau sautoir Aqua à deux perles en goutte, et le nouveau Celestine.",art:{type:"pendant",parts:["gem:6","link","tear:22"],tint:"white",metal:"gold"}},
  {key:"sets",title:"Parures",intro:"Collier et boucles pensés pour être portés ensemble, à prix de parure. Nouveau cette saison : cinq parures Aqua.",art:{type:"studs",items:[{tint:"white",deco:"solitaire",metal:"gold"},{tint:"tahitian",deco:"solitaire"}],r:40}},
- {key:"lumiere",title:"LUMIÈRE",intro:"Notre collection de moissanite : des pierres rondes taille brillant, au feu et à l’éclat dignes d’un diamant, serties d’argent sterling.",art:{type:"mstuds",r:44,single:true}},
+ {key:"lumiere",title:"LUMIÈRE",intro:"Notre collection de moissanite : des pierres rondes taille brillant, au feu et à l’éclat dignes d’un diamant, serties d’argent sterling, et le nouveau pendentif perle Cascade.",art:{type:"mstuds",r:44,single:true}},
  {key:"upcoming",soon:true,title:"La collection Asher Max",intro:"Une ligne intemporelle créée par Asher Max, dont quelques pièces méritent d’être des éditions limitées. Un premier aperçu des pièces à venir.",art:{type:"set",pend:["pave","link","tear:15"],ear:{type:"drops",parts:["hook","pave","link","tear:13"]},tint:"white",metal:"silver"}}
 ];
 
@@ -295,6 +297,7 @@ const P = [
 {cat:"pendants",name:"Aqua",sub:"Collier double perle goutte",kick:"Nouveau · Deux perles goutte, 9–10 mm · Sautoir 76 cm",isNew:true,
  desc:"Un sautoir fluide en chaîne serpent, terminé par deux perles d’eau douce en goutte. Une hélice coulissante sertie d’ÉCLAT permet de le porter en ras-de-cou ou en long pendant élégant.",
  rows:[["Perles blanches","76 cm",595,67842265350329],["Perles mauve-aubergine","76 cm",595,68151265034425]],art:{type:"pendant",parts:["gem:5","link","tear:14"],tint:"white"}},
+{"cat": "pendants", "name": "Celestine", "sub": "Collier à stations ÉCLAT", "kick": "Nouveau · ÉCLAT · Argent sterling 925", "isNew": true, "noGrade": true, "desc": "Une fine chaîne en argent sterling parsemée de boules scintillantes ÉCLAT, comme des étoiles sur le décolleté. 40 cm + 5 cm réglable, avec une petite breloque cœur.", "rows": [["Argent", "40 + 5 cm", 295, 69203977207993], ["Or rose", "40 + 5 cm", 295, 69203977240761]], "art": {"type": "pendant", "parts": ["gem:5"], "tint": "white"}},
 /* ---------- sets ---------- */
 {cat:"sets",name:"Éclair Set",sub:"Pendentif &amp; boucles pendantes",kick:"Argent sterling · Perles d’eau douce goutte",
  desc:"Le look Éclair complet : les longues boucles pendantes et le pendentif goutte assorti.",
@@ -349,7 +352,12 @@ const P = [
  rows:[["Argent sterling","2 ct au total",495,67710415405241]],art:{type:"drops",parts:["hook","link","facet:18"],tint:"white"}},
 {"cat": "lumiere", "name": "Éternelle", "sub": "Bracelet tennis moissanite", "kick": "Nouveau · LUMIÈRE · Moissanite · Finition or blanc 18 carats", "isNew": true, "desc": "Une ligne ininterrompue de moissanites de laboratoire LUMIÈRE, en argent sterling 925 avec une finition or blanc 18 carats. L’élégance pure, tout en sobriété.", "rows": [["17 cm", null,595,68798663852217], ["18 cm", null,595,68798663884985]], "art": {"type": "mstuds", "r": 40}},
 {"cat": "lumiere", "name": "Éternelle & El Dorado", "sub": "Bracelet tennis & clous d’oreilles", "kick": "Nouveau · LUMIÈRE · Parure moissanite", "isNew": true, "desc": "Bracelet tennis Éternelle et clous El Dorado. Boucles : 2 carats au total, 1 carat par boucle.", "rows": [["17 cm", null,895,68798689509561], ["18 cm", null,895,68798689542329]], "art": {"type": "mstuds", "r": 40}, "note": "Séparément <em>1 190 ₪</em>"},
-{"cat": "lumiere", "name": "Éternelle & Silverado", "sub": "Bracelet tennis & pendants d’oreilles", "kick": "Nouveau · LUMIÈRE · Parure moissanite", "isNew": true, "desc": "Bracelet tennis Éternelle et pendants Silverado. Boucles : 2 carats au total, 1 carat par boucle.", "rows": [["17 cm", null,895,68798689575097], ["18 cm", null,895,68798689607865]], "art": {"type": "mstuds", "r": 40}, "note": "Séparément <em>1 190 ₪</em>"}
+{"cat": "lumiere", "name": "Éternelle & Silverado", "sub": "Bracelet tennis & pendants d’oreilles", "kick": "Nouveau · LUMIÈRE · Parure moissanite", "isNew": true, "desc": "Bracelet tennis Éternelle et pendants Silverado. Boucles : 2 carats au total, 1 carat par boucle.", "rows": [["17 cm", null,895,68798689575097], ["18 cm", null,895,68798689607865]], "art": {"type": "mstuds", "r": 40}, "note": "Séparément <em>1 190 ₪</em>"},
+{"cat": "lumiere", "name": "Cascade", "sub": "Pendentif perle & moissanite", "kick": "Nouveau · LUMIÈRE · Moissanite · Finition or blanc 18 carats", "isNew": true, "desc": "Des moissanites de laboratoire en quatre tailles descendent en cascade jusqu’à une perle de culture blanche lumineuse. Argent sterling avec finition or blanc 18 carats, sur une chaîne serpent de 43 cm finition rhodium. Chaque pierre est livrée avec son propre certificat GRA.", "rows": [["Argent sterling", "43 cm", 595, 69197062668473]], "art": {"type": "pendant", "parts": ["gem:5", "link", "tear:20"], "tint": "white"}},
+{"cat": "lumiere", "name": "Cascade & Éclair", "sub": "Pendentif & pendants d’oreilles", "kick": "Nouveau · LUMIÈRE · Parure moissanite", "isNew": true, "desc": "Le pendentif Cascade et les pendants d’oreilles Éclair à perle goutte.", "rows": [["Argent sterling", null, 895, 69198591099065]], "art": {"type": "pendant", "parts": ["gem:5", "link", "tear:20"], "tint": "white"}, "note": "Séparément <em>990 ₪</em>"},
+{"cat": "lumiere", "name": "Cascade & Vivienne", "sub": "Pendentif & clous Vivienne", "kick": "Nouveau · LUMIÈRE · Parure moissanite", "isNew": true, "desc": "Le pendentif Cascade et les clous en perle blanche Vivienne, taille Classic (8–9 mm).", "rows": [["Argent sterling", "Classic", 795, 69198591295673]], "art": {"type": "pendant", "parts": ["gem:5", "link", "tear:20"], "tint": "white"}, "note": "Séparément <em>890 ₪</em>"},
+{"cat": "lumiere", "name": "Cascade & Tri-Star", "sub": "Pendentif & clous Tri-Star", "kick": "Nouveau · LUMIÈRE · Parure moissanite", "isNew": true, "desc": "Le pendentif Cascade et les clous en perle blanche Estelle Tri-Star, taille Classic (8–9 mm).", "rows": [["Argent sterling", "Classic", 895, 69198591492281]], "art": {"type": "pendant", "parts": ["gem:5", "link", "tear:20"], "tint": "white"}, "note": "Séparément <em>1 030 ₪</em>"},
+{"cat": "lumiere", "name": "Cascade & Éternelle", "sub": "Pendentif & bracelet tennis", "kick": "Nouveau · LUMIÈRE · Parure moissanite", "isNew": true, "desc": "Le pendentif Cascade et le bracelet tennis moissanite Éternelle, en 17 ou 18 cm.", "rows": [["17 cm", null, 1095, 69200288284857], ["18 cm", null, 1095, 69200288317625]], "art": {"type": "pendant", "parts": ["gem:5", "link", "tear:20"], "tint": "white"}, "note": "Séparément <em>1 190 ₪</em>"}
 ];
 
 /* ===================== DRAWING ===================== */
@@ -512,7 +520,7 @@ const PHOTOS={
 "Solar & Tri-Star":["solar-tristar-set"],"Solaray Set":["solaray-set-gold","solaray-set-silver-grey"],
 "Venus Set":["venus-set-gold-photo"],
 "Aqua|Boucles perle goutte":["aqua-earrings-white","aqua-earrings-mauve"],"Aqua|Collier double perle goutte":["aqua-necklace"],
-"Aqua Set":["aqua-set"],"Aqua & Vivienne":["aqua-vivienne-set"],"Aqua & Estelle":["aqua-estelle-set"],"Aqua & Tri-Star":["aqua-tristar-set"],"Aqua & Lunaire":["aqua-lunaire-set"],"El Dorado":["eldorado-front"],"Coronado":["coronado"],"Silverado":["silverado-front"],"Éternelle":["eternelle-bracelet","eternelle-giftbox"],"Éternelle & El Dorado":["eternelle-eldorado-set","eternelle-eldorado-giftbox"],"Éternelle & Silverado":["eternelle-silverado-set","eternelle-silverado-giftbox"]};
+"Aqua Set":["aqua-set"],"Aqua & Vivienne":["aqua-vivienne-set"],"Aqua & Estelle":["aqua-estelle-set"],"Aqua & Tri-Star":["aqua-tristar-set"],"Aqua & Lunaire":["aqua-lunaire-set"],"El Dorado":["eldorado-front"],"Coronado":["coronado"],"Silverado":["silverado-front"],"Éternelle":["eternelle-bracelet","eternelle-giftbox"],"Éternelle & El Dorado":["eternelle-eldorado-set","eternelle-eldorado-giftbox"],"Éternelle & Silverado":["eternelle-silverado-set","eternelle-silverado-giftbox"],"Cascade":["cascade-pendant"],"Cascade & Éclair":["cascade-pendant","eclair-earrings"],"Cascade & Vivienne":["cascade-pendant","vivienne-white"],"Cascade & Tri-Star":["cascade-pendant","estelle-tristar-white"],"Cascade & Éternelle":["cascade-pendant","eternelle-bracelet"],"Celestine":["celestine-silver","celestine-rosegold"]};
 function photosFor(p){return PHOTOS[p.name+"|"+p.sub]||PHOTOS[p.name]||null;}
 function photoBlock(p){const ph=photosFor(p);if(!ph)return null;
   return `<div class="photos n${ph.length}">${ph.map(f=>`<div class="ph"><img src="../photos/${f}.jpg" alt="${p.name} ${p.sub}" loading="lazy" decoding="async"></div>`).join("")}</div>`;}
@@ -534,7 +542,7 @@ const chapterTitle=k=>CHAPTERS.find(c=>c.key===k).title;
 function productPage(p,i){if(p.soon)p.matrix=null;
   const nr=p.soon?2:(p.matrix?p.matrix.rows.length+2:p.rows.length);const tc=nr>=6?" tighter":nr>=3?" tight":"";
   return `<div class="page prod${tc}${p.soon?" soon":""}"><div class="run"><span>${p.soon?"Asher Max":chapterTitle(p.cat)}</span><span>Timeless Pearls</span></div>
-  ${photoBlock(p)||`<div class="art">${art(p.art)}</div>`}<div class="copy">${p.matrix?"":`<div class="kick">${p.kick}</div>`}<h2 class="pname">${p.name}${p.isNew?`<span class="newtag">Nouveau</span>`:""}</h2>${p.cat!=="lumiere"&&!p.soon?`<div class="pgrade">PEARL GRADE AAAA</div>`:""}<div class="psub">${p.sub}</div>
+  ${photoBlock(p)||`<div class="art">${art(p.art)}</div>`}<div class="copy">${p.matrix?"":`<div class="kick">${p.kick}</div>`}<h2 class="pname">${p.name}${p.isNew?`<span class="newtag">Nouveau</span>`:""}</h2>${p.cat!=="lumiere"&&!p.soon&&!p.noGrade?`<div class="pgrade">PEARL GRADE AAAA</div>`:""}<div class="psub">${p.sub}</div>
   ${p.matrix?"":`<p class="desc">${p.desc}</p>`}${p.soon?soonBlock():priceBlock(p)}${p.note?`<p class="note">${p.note}</p>`:""}</div><div class="folio">${i}</div></div>`;
 }
 const ROMAN=["I","II","III","IV","V","VI"];
@@ -650,7 +658,7 @@ pages.push(i=>`<div class="page prose"><div class="run"><span>Commander</span><s
    <div><span class="k">Horaires</span><span class="v sm">Du dimanche au jeudi, 9 h – 18 h</span></div>
   </div>
   <p class="note" style="margin-top:14px">Livraison offerte dès 500 ₪ · Certificat d’authenticité · Écrin lumineux · Garantie 12 mois</p>
-  <p class="fine">Prix en shekels israéliens (₪), en vigueur au 24 novembre 2026.</p>
+  <p class="fine">Prix en shekels israéliens (₪), en vigueur au 14 décembre 2026.</p>
   <div class="folio">${i}</div></div>`);
 pages.push(()=>`<div class="page cover"><div class="frame" style="justify-content:center;gap:14px">
   <img class="logo back" src="../photos/logo.png" alt="Maison Perle · Timeless Pearls">
@@ -759,4 +767,5 @@ layout();
 })();
 </script>
 
+<script src="../music.js"></script>
 </body></html>
