@@ -39,8 +39,8 @@
     document.title=t(document.title);
     var md=document.querySelector('meta[name=description]');if(md)md.content=t(md.content);
     walk(document.body);
-    // lookbook links: FR and HE have their own lookbook editions
-    if(lang==='fr'||lang==='he')document.querySelectorAll('a[href*="lookbook/"]').forEach(function(a){var h=a.getAttribute('href');if(!/lookbook\/(fr|he)\//.test(h)&&!/\.pdf$/.test(h))a.setAttribute('href',h.replace(/lookbook\/?$/,'lookbook/'+lang+'/').replace(/lookbook\/index\.html$/,'lookbook/'+lang+'/'));});
+    // lookbook links: FR, HE and AR have their own lookbook editions
+    if(lang==='fr'||lang==='he'||lang==='ar')document.querySelectorAll('a[href*="lookbook/"]').forEach(function(a){var h=a.getAttribute('href');if(!/lookbook\/(fr|he|ar)\//.test(h)&&!/\.pdf$/.test(h))a.setAttribute('href',h.replace(/lookbook\/?$/,'lookbook/'+lang+'/').replace(/lookbook\/index\.html$/,'lookbook/'+lang+'/'));});
     new MutationObserver(function(ms){ms.forEach(function(m){
       if(m.type==='characterData')tNode(m.target);
       else if(m.type==='attributes')tEl(m.target);
