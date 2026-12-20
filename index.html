@@ -361,6 +361,24 @@
   .tp-sg svg{flex-shrink:0}
   .tp-sgd{position:fixed;inset:0;margin:auto;height:fit-content;border:0;padding:0;width:min(460px,92vw);max-height:88vh;background:#fff;color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.18)}
   .tp-sgd::backdrop{background:rgba(0,0,0,.45)}
+  .add.reserve{background:#fff;color:var(--ink);border:1px solid var(--gold);letter-spacing:.06em}
+  .add.reserve:hover{background:var(--soft)}
+  .tp-rsv{position:fixed;inset:0;margin:auto;height:fit-content;border:0;padding:0;width:min(460px,92vw);max-height:90vh;background:#fff;color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.18)}
+  .tp-rsv::backdrop{background:rgba(0,0,0,.45)}
+  .tp-rsv .in{position:relative;padding:30px 26px 24px;overflow-y:auto;max-height:90vh}
+  .tp-rsv .x{position:absolute;top:8px;inset-inline-end:10px;background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--muted)}
+  .tp-rsv h3{margin:0 0 4px;font-size:23px}
+  .tp-rsv .pn{margin:0 0 10px;font-size:14px;color:var(--gold);letter-spacing:.04em}
+  .tp-rsv p{margin:0 0 16px;font-size:14px;line-height:1.6;color:var(--muted)}
+  .tp-rsv label{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+  .tp-rsv input,.tp-rsv textarea{width:100%;box-sizing:border-box;border:1px solid var(--line);padding:11px 12px;font:inherit;font-size:15px;margin:0 0 12px;background:#fff;color:var(--ink)}
+  .tp-rsv input:focus,.tp-rsv textarea:focus{outline:2px solid var(--gold-l);border-color:var(--gold)}
+  .tp-rsv .send{width:100%;margin-top:4px}
+  .tp-rsv .fine{text-align:center;font-size:12px;letter-spacing:.08em;margin:10px 0 0}
+  .tp-rsv .ok{display:none}
+  .tp-rsv.done form{display:none}
+  .tp-rsv.done .ok{display:block}
+  .tp-rsv .wa{display:inline-block;margin-top:6px;color:var(--gold);text-decoration:underline;font-size:14px}
   .tp-sgd .in{position:relative;padding:32px 28px 28px;overflow-y:auto;max-height:88vh}
   .tp-sgd h3{margin:0 0 8px;font-size:24px}
   .tp-sgd p{margin:0 0 18px;font-size:14px;line-height:1.6}
@@ -666,9 +684,9 @@
           <div class="price" data-price="249">₪249</div>
           <div class="opts">
             <button class="op on" type="button" data-variant="47283631063225" data-price="249" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516555112633-1200.png?v=1786085916&amp;width=700">Bijou · 7–8 mm</button>
-            <button class="op" type="button" data-variant="49161493151929" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516555112633-1200.png?v=1786085916&amp;width=700">Classic · 8–9 mm</button>
-            <button class="op" type="button" data-variant="47229834985657" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516555112633-1200.png?v=1786085916&amp;width=700">Royal · 9–10 mm</button>
-            <button class="op" type="button" data-variant="47265146765497" data-price="480" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516555112633-1200.png?v=1786085916&amp;width=700">Grande · 10–11 mm</button>
+            <button class="op" type="button" data-variant="49161493151929" data-soldout="1" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516555112633-1200.png?v=1786085916&amp;width=700">Classic · 8–9 mm</button>
+            <button class="op" type="button" data-variant="47229834985657" data-soldout="1" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516555112633-1200.png?v=1786085916&amp;width=700">Royal · 9–10 mm</button>
+            <button class="op" type="button" data-variant="47265146765497" data-soldout="1" data-price="480" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516555112633-1200.png?v=1786085916&amp;width=700">Grande · 10–11 mm</button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -676,15 +694,15 @@
             <div class="cmsg" role="status"></div>
           </details>
         </article>
-        <article class="product" data-variant="48151523426489" data-cat="earrings" hidden>
+        <article class="product" data-variant="48151523426489" data-soldout="1" data-cat="earrings" hidden>
           <div class="frame"><img src="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604776530105-1200.png?v=1786085926&amp;width=700" alt="Estelle Pearl &amp; ÉCLAT Stud Earrings (Silver Grey)" loading="lazy"></div>
           <h3>Estelle Stud · Silver Grey</h3>
           <div class="grade">PEARL GRADE AAAA</div>
           <div class="meta">Silver grey pearl topped with an ÉCLAT gem</div>
           <div class="price" data-price="360">₪360</div>
           <div class="opts">
-            <button class="op on" type="button" data-variant="48151523426489" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604776530105-1200.png?v=1786085926&amp;width=700">Classic · 8–9 mm</button>
-            <button class="op" type="button" data-variant="48158707417273" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604776530105-1200.png?v=1786085926&amp;width=700">Royal · 9–10 mm</button>
+            <button class="op on" type="button" data-variant="48151523426489" data-soldout="1" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604776530105-1200.png?v=1786085926&amp;width=700">Classic · 8–9 mm</button>
+            <button class="op" type="button" data-variant="48158707417273" data-soldout="1" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604776530105-1200.png?v=1786085926&amp;width=700">Royal · 9–10 mm</button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -692,15 +710,15 @@
             <div class="cmsg" role="status"></div>
           </details>
         </article>
-        <article class="product" data-variant="48151550460089" data-cat="earrings" hidden>
+        <article class="product" data-variant="48151550460089" data-soldout="1" data-cat="earrings" hidden>
           <div class="frame"><img src="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778496185-1200.png?v=1786085922&amp;width=700" alt="Estelle Pearl &amp; ÉCLAT Stud Earrings (Champagne Pink)" loading="lazy"></div>
           <h3>Estelle Stud · Champagne Pink</h3>
           <div class="grade">PEARL GRADE AAAA</div>
           <div class="meta">Champagne pink pearl topped with an ÉCLAT gem</div>
           <div class="price" data-price="360">₪360</div>
           <div class="opts">
-            <button class="op on" type="button" data-variant="48151550460089" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778496185-1200.png?v=1786085922&amp;width=700">Classic · 8–9 mm</button>
-            <button class="op" type="button" data-variant="48158709514425" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778496185-1200.png?v=1786085922&amp;width=700">Royal · 9–10 mm</button>
+            <button class="op on" type="button" data-variant="48151550460089" data-soldout="1" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778496185-1200.png?v=1786085922&amp;width=700">Classic · 8–9 mm</button>
+            <button class="op" type="button" data-variant="48158709514425" data-soldout="1" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778496185-1200.png?v=1786085922&amp;width=700">Royal · 9–10 mm</button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -708,16 +726,16 @@
             <div class="cmsg" role="status"></div>
           </details>
         </article>
-        <article class="product" data-variant="49161494233273" data-cat="earrings" hidden>
+        <article class="product" data-variant="49161494233273" data-soldout="1" data-cat="earrings" hidden>
           <div class="frame"><img src="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778725561-1200.png?v=1786085932&amp;width=700" alt="Estelle Pearl &amp; ÉCLAT Stud Earrings (Tahitian Grey Color)" loading="lazy"></div>
           <h3>Estelle Stud · Tahitian Grey Color</h3>
           <div class="grade">PEARL GRADE AAAA</div>
           <div class="meta">Tahitian-grey colour freshwater pearl topped with an ÉCLAT gem</div>
           <div class="price" data-price="249">₪249</div>
           <div class="opts">
-            <button class="op on" type="button" data-variant="49161494233273" data-price="249" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778725561-1200.png?v=1786085932&amp;width=700">Bijou · 7–8 mm</button>
-            <button class="op" type="button" data-variant="48151583228089" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778725561-1200.png?v=1786085932&amp;width=700">Classic · 8–9 mm</button>
-            <button class="op" type="button" data-variant="48158709973177" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778725561-1200.png?v=1786085932&amp;width=700">Royal · 9–10 mm</button>
+            <button class="op on" type="button" data-variant="49161494233273" data-soldout="1" data-price="249" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778725561-1200.png?v=1786085932&amp;width=700">Bijou · 7–8 mm</button>
+            <button class="op" type="button" data-variant="48151583228089" data-soldout="1" data-price="360" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778725561-1200.png?v=1786085932&amp;width=700">Classic · 8–9 mm</button>
+            <button class="op" type="button" data-variant="48158709973177" data-soldout="1" data-price="430" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604778725561-1200.png?v=1786085932&amp;width=700">Royal · 9–10 mm</button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -1081,10 +1099,10 @@
           <div class="meta">Classic white freshwater pearl studs on sterling silver posts</div>
           <div class="price" data-price="295">₪295</div>
           <div class="opts">
-            <button class="op" type="button" data-variant="68094760911033" data-price="249" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516549312697-1200.png?v=1786085979&amp;width=700">Bijou · 7–8 mm</button>
+            <button class="op" type="button" data-variant="68094760911033" data-soldout="1" data-price="249" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516549312697-1200.png?v=1786085979&amp;width=700">Bijou · 7–8 mm</button>
             <button class="op on" type="button" data-variant="47229794713785" data-price="295" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516549312697-1200.png?v=1786085979&amp;width=700">Classic · 8–9 mm</button>
             <button class="op" type="button" data-variant="47229794681017" data-price="340" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516549312697-1200.png?v=1786085979&amp;width=700">Royal · 9–10 mm</button>
-            <button class="op" type="button" data-variant="47265195655353" data-price="400" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516549312697-1200.png?v=1786085979&amp;width=700">Grande · 10–11 mm</button>
+            <button class="op" type="button" data-variant="47265195655353" data-soldout="1" data-price="400" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8516549312697-1200.png?v=1786085979&amp;width=700">Grande · 10–11 mm</button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <details class="ctab"><summary>Enter discount coupon for best price</summary>
@@ -1092,7 +1110,7 @@
             <div class="cmsg" role="status"></div>
           </details>
         </article>
-        <article class="product" data-variant="48151153475769" data-cat="earrings" hidden>
+        <article class="product" data-variant="48151153475769" data-soldout="1" data-cat="earrings" hidden>
           <div class="frame"><img src="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604703817913-1200.png?v=1786085995&amp;width=700" alt="Vivienne Tahitian-grey colour pearl stud earrings" loading="lazy"></div>
           <h3>Vivienne Stud · Tahitian Grey Color</h3>
           <div class="grade">PEARL GRADE AAAA</div>
@@ -1122,7 +1140,7 @@
             <div class="cmsg" role="status"></div>
           </details>
         </article>
-        <article class="product" data-variant="48151509139641" data-cat="earrings" hidden>
+        <article class="product" data-variant="48151509139641" data-soldout="1" data-cat="earrings" hidden>
           <div class="frame"><img src="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/mp-8604765421753-1200.png?v=1786085990&amp;width=700" alt="Vivienne Pearl Stud (Silver Gray)" loading="lazy"></div>
           <h3>Vivienne Stud · Silver Grey</h3>
           <div class="grade">PEARL GRADE AAAA</div>
@@ -1142,9 +1160,9 @@
           <div class="price" data-price="98" data-was="240" data-nocoupon>₪98 <s class="was">₪240</s></div>
           <div class="opts">
             <button class="op on" type="button" data-variant="49161350906041" data-price="98" data-was="240" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/1-white-pearl.png?v=1789645965&amp;width=700">White · Muse (5–6 mm)</button>
-            <button class="op" type="button" data-variant="49161350938809" data-price="98" data-was="240" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/2-pink-pearl.png?v=1789645968&amp;width=700">Champagne Pink · Muse (5–6 mm)</button>
-            <button class="op" type="button" data-variant="49161350971577" data-price="98" data-was="240" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/1-white-pearl.png?v=1789645965&amp;width=700">White · Icon (6–7 mm)</button>
-            <button class="op" type="button" data-variant="49161351004345" data-price="98" data-was="240" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/2-pink-pearl.png?v=1789645968&amp;width=700">Champagne Pink · Icon (6–7 mm)</button>
+            <button class="op" type="button" data-variant="49161350938809" data-soldout="1" data-price="98" data-was="240" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/2-pink-pearl.png?v=1789645968&amp;width=700">Champagne Pink · Muse (5–6 mm)</button>
+            <button class="op" type="button" data-variant="49161350971577" data-soldout="1" data-price="98" data-was="240" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/1-white-pearl.png?v=1789645965&amp;width=700">White · Icon (6–7 mm)</button>
+            <button class="op" type="button" data-variant="49161351004345" data-soldout="1" data-price="98" data-was="240" data-img="https://cdn.shopify.com/s/files/1/0791/6050/8601/files/2-pink-pearl.png?v=1789645968&amp;width=700">Champagne Pink · Icon (6–7 mm)</button>
           </div>
           <button class="btn solid add" type="button">Add to Cart</button>
           <p class="cmsg ok" style="padding:8px 0 0">Special price — discount coupons don't apply to this item</p>
@@ -1680,6 +1698,7 @@
   document.querySelectorAll('.add').forEach(function(b){
     b.addEventListener('click',function(){
       var card=b.closest('[data-variant],[data-url]'); if(!card) return;
+      if(b.dataset.out==='1'){ if(window.tpReserve) tpReserve(card); return; }
       var url = card.dataset.url ? card.dataset.url + (applied ? '?discount='+applied : '')
               : 'https://maisonperle.store/cart/'+card.dataset.variant+':1' + (applied ? '?discount='+applied : '');
       toast.textContent='Taking you to secure checkout…'; toast.classList.add('show');
@@ -1746,9 +1765,10 @@
   function syncStock(p){
     var sel=p.querySelector('.sw.on,.op.on'), btn=p.querySelector('.add'); if(!btn) return;
     if(!btn.dataset.label) btn.dataset.label=btn.textContent;
-    var out=sel && sel.dataset.soldout==='1';
-    btn.disabled=!!out; btn.textContent=out?'Sold out · back soon':btn.dataset.label; btn.classList.toggle('soldout',!!out);
+    var out=sel ? sel.dataset.soldout==='1' : p.dataset.soldout==='1';
+    btn.disabled=false; btn.dataset.out=out?'1':''; btn.textContent=out?'Reserve — pay when available':btn.dataset.label; btn.classList.toggle('reserve',!!out);
   }
+  window.tpSyncStock=syncStock;
   document.querySelectorAll('.product').forEach(function(p){
     p.querySelectorAll('.sw,.op').forEach(function(s){ s.addEventListener('click',function(){ syncStock(p); }); });
     syncStock(p);
@@ -1797,6 +1817,70 @@
     // show once: after 8 seconds; if closed, not again for 7 days
     var st=store('tp_vip')||''; var last=st.indexOf('closed:')===0?+st.slice(7):0;
     if(st!=='joined' && (!last || Date.now()-last>7*864e5)) setTimeout(open,8000);
+  })();
+</script>
+<dialog class="tp-rsv" id="tp-rsv" aria-labelledby="tp-rsv-h" onclick="if(event.target===this)this.close()">
+  <div class="in">
+    <button type="button" class="x" aria-label="Close" onclick="this.closest('dialog').close()">&times;</button>
+    <h3 id="tp-rsv-h">Sold out — reserve yours</h3>
+    <div class="pn" id="tp-rsv-pn"></div>
+    <form id="tp-rsv-f">
+      <p>Order it now and pay nothing today. As soon as it is back in stock, we will contact you with a secure payment link. Your piece is reserved for you.</p>
+      <label for="tp-rsv-name">Name</label><input id="tp-rsv-name" name="name" type="text" autocomplete="name" required>
+      <label for="tp-rsv-email">Email</label><input id="tp-rsv-email" name="email" type="email" autocomplete="email" required>
+      <label for="tp-rsv-phone">Phone / WhatsApp</label><input id="tp-rsv-phone" name="phone" type="tel" autocomplete="tel" required>
+      <label for="tp-rsv-qty">Quantity</label><input id="tp-rsv-qty" name="qty" type="number" min="1" max="20" value="1">
+      <label for="tp-rsv-note">Note (optional)</label><textarea id="tp-rsv-note" name="note" rows="2"></textarea>
+      <button type="submit" class="btn solid send">Reserve — pay when available</button>
+      <p class="fine">No payment now · No obligation</p>
+    </form>
+    <div class="ok" role="status">
+      <p>Thank you! Your reservation has been received. We will contact you with a payment link as soon as your piece is available.</p>
+      <a class="wa" id="tp-rsv-wa" href="https://wa.me/972586380993" target="_blank" rel="noopener">Prefer WhatsApp? Send it to Asher</a>
+    </div>
+  </div>
+</dialog>
+<iframe name="tp-rsv-frame" title="Reservation" style="display:none"></iframe>
+<script>
+  (function(){
+    var d=document.getElementById('tp-rsv'), f=document.getElementById('tp-rsv-f'), cur=null;
+    // live stock from Maison Perle (falls back to the built-in sold-out list if unreachable)
+    try{
+      fetch('https://maisonperle.store/products.json?limit=250').then(function(r){return r.json();}).then(function(j){
+        var av={}; (j.products||[]).forEach(function(p){(p.variants||[]).forEach(function(v){av[v.id]=v.available;});});
+        document.querySelectorAll('[data-variant]').forEach(function(el){
+          var a=av[el.dataset.variant]; if(a===undefined) return;
+          if(a) el.removeAttribute('data-soldout'); else el.setAttribute('data-soldout','1');
+        });
+        document.querySelectorAll('.product').forEach(function(p){ if(window.tpSyncStock) tpSyncStock(p); });
+      }).catch(function(){});
+    }catch(e){}
+    window.tpReserve=function(card){
+      var sel=card.querySelector('.sw.on,.op.on');
+      var name=(card.querySelector('h3')||{}).textContent||'';
+      var opt=sel?(sel.getAttribute('aria-label')||sel.textContent||'').trim():'';
+      cur={name:name.trim(), opt:opt, variant:(sel&&sel.dataset.variant)||card.dataset.variant||''};
+      document.getElementById('tp-rsv-pn').textContent=cur.name+(opt?' · '+opt:'');
+      d.classList.remove('done');
+      if(d.showModal) d.showModal(); else d.setAttribute('open','');
+    };
+    f.addEventListener('submit',function(e){
+      e.preventDefault(); if(!cur) return;
+      var g=function(n){return f.elements[n].value.trim();};
+      var lang=(window.TPi18n&&TPi18n.lang)||'en';
+      var fields=[['form_type','contact'],['utf8','\u2713'],
+        ['contact[Request]','RESERVATION – pay when available (Timeless Pearls)'],
+        ['contact[Product]',cur.name],['contact[Option]',cur.opt],['contact[Variant ID]',cur.variant],
+        ['contact[Product link]','https://maisonperle.store/variants/'+cur.variant],
+        ['contact[Name]',g('name')],['contact[email]',g('email')],['contact[Phone]',g('phone')],
+        ['contact[Quantity]',g('qty')||'1'],['contact[Language]',lang],['contact[body]',g('note')]];
+      var pf=document.createElement('form'); pf.method='POST'; pf.action='https://maisonperle.store/contact#contact_form'; pf.target='tp-rsv-frame'; pf.style.display='none';
+      fields.forEach(function(kv){var i=document.createElement('input'); i.type='hidden'; i.name=kv[0]; i.value=kv[1]; pf.appendChild(i);});
+      document.body.appendChild(pf); pf.submit(); setTimeout(function(){pf.remove();},3000);
+      var msg='Hello Asher, I would like to reserve (pay when available): '+cur.name+(cur.opt?' – '+cur.opt:'')+' × '+(g('qty')||'1')+'. '+g('name')+', '+g('phone')+', '+g('email');
+      document.getElementById('tp-rsv-wa').href='https://wa.me/972586380993?text='+encodeURIComponent(msg);
+      d.classList.add('done'); f.reset();
+    });
   })();
 </script>
 <dialog class="tp-sgd" id="tp-sgd" aria-label="Pearl Size Guide" onclick="if(event.target===this)this.close()">
