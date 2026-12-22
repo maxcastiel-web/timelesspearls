@@ -286,7 +286,7 @@ const P = [
 {cat:"pendants",name:"Venus",sub:"Seven-Pearl Station Necklace",kick:"Seven AAAA pearls, 8–9 mm · Exclusive design",
  desc:"Seven lustrous round pearls stationed along a fine chain. An exclusive design, custom made by skilled artisans.",
  rows:[["18k gold-plated","42 cm + 6 cm",695,49161480011961],["18k gold-plated","50 cm",695,68414940348601],["Sterling silver","50 cm",695,68414940381369]],art:{type:"station"}},
-{cat:"pendants",name:"Blanc de Blanc",sub:"Pearl Strand Necklace",kick:"New · AAA pearls, 6.5–7 mm · Snap-back clasp",isNew:true,
+{cat:"pendants",name:"Blanc de Blanc","grade":"AAA",sub:"Pearl Strand Necklace",kick:"New · AAA pearls, 6.5–7 mm · Snap-back clasp",isNew:true,
  desc:"A full strand of nearly round white freshwater pearls: the classic every collection begins with.",
  rows:[["White pearls · 6.5–7 mm","42 cm",620,68776230846649]],art:{type:"station"}},
 {"cat": "pendants", "name": "Doublé", "sub": "Freshwater Pearl Necklace", "kick": "New · 26 AAAA freshwater pearls, 5.5–6 mm", "isNew": true, "desc": "Two twisting strands of sterling silver wire scattered with pairs of egg-shape freshwater pearls. Blanc with gold-plated beads, Blanc & Argent with silver beads.", "rows": [["Blanc · White", "43 cm + 6 cm", 645, 68777453093049], ["Blanc & Argent · White & grey", "43 cm + 6 cm", 645, 68777453125817]], "art": {"type": "station"}},
@@ -543,7 +543,7 @@ const chapterTitle=k=>CHAPTERS.find(c=>c.key===k).title;
 function productPage(p,i){if(p.soon)p.matrix=null;
   const nr=p.soon?2:(p.matrix?p.matrix.rows.length+2:p.rows.length);const tc=nr>=6?" tighter":nr>=3?" tight":"";
   return `<div class="page prod${tc}${p.soon?" soon":""}"><div class="run"><span>${p.soon?"Asher Max":chapterTitle(p.cat)}</span><span>Timeless Pearls</span></div>
-  ${photoBlock(p)||`<div class="art">${art(p.art)}</div>`}<div class="copy">${p.matrix?"":`<div class="kick">${p.kick}</div>`}<h2 class="pname">${p.name}${p.isNew?`<span class="newtag">New</span>`:""}</h2>${p.cat!=="lumiere"&&!p.soon&&!p.noGrade?`<div class="pgrade">PEARL GRADE AAAA</div>`:""}<div class="psub">${p.sub}</div>
+  ${photoBlock(p)||`<div class="art">${art(p.art)}</div>`}<div class="copy">${p.matrix?"":`<div class="kick">${p.kick}</div>`}<h2 class="pname">${p.name}${p.isNew?`<span class="newtag">New</span>`:""}</h2>${p.cat!=="lumiere"&&!p.soon&&!p.noGrade?`<div class="pgrade">PEARL GRADE ${p.grade||"AAAA"}</div>`:""}<div class="psub">${p.sub}</div>
   ${p.matrix?"":`<p class="desc">${p.desc}</p>`}${p.soon?soonBlock():priceBlock(p)}${p.note?`<p class="note">${p.note}</p>`:""}</div><div class="folio">${i}</div></div>`;
 }
 const ROMAN=["I","II","III","IV","V","VI"];
