@@ -118,6 +118,7 @@
   .swatches{display:flex;gap:8px;margin-top:8px}
   .thumbs{display:flex;gap:6px;margin:-4px 0 10px}
   .thumbs button{flex:0 0 calc((100% - 18px)/4);aspect-ratio:1/1;padding:0;border:1.5px solid var(--line);background:var(--soft) center/cover no-repeat;cursor:pointer;transition:border-color .2s}
+  .boxnote{margin:-4px 0 10px;font-size:11.5px;line-height:1.4;opacity:.7}
   .thumbs button.main{background-size:contain}
   .thumbs button.on{border-color:var(--ink)}
   .product .frame img.extra{padding:0 !important;object-fit:cover;mix-blend-mode:normal}
@@ -1783,9 +1784,11 @@
     go();window.addEventListener('hashchange',go);})();
   // product photo gallery: product photo + gift box
   var EXTRA=[
-    ['https://cdn.shopify.com/s/files/1/0791/6050/8601/files/IMG_8524.jpg?v=1796755982','Signature gift box'],
-    ['https://cdn.shopify.com/s/files/1/0791/6050/8601/files/IMG_8525.jpg?v=1796755982','Illuminated gift box, open']
+    ['images/estelle-in-gift-box.jpg','Estelle studs in the illuminated gift box'],
+    ['images/estelle-gift-box-presented.jpg','Estelle studs presented in the gift box']
   ];
+  // the box photos show the white Estelle studs: say so on every other product
+  var NOTE_OTHER='Gift box photos show our white Estelle studs, sold separately.', NOTE_SET='Gift box photos show the white Estelle studs.';
   document.querySelectorAll('#shop .grid .product').forEach(function(p){
     var fr=p.querySelector('.frame'), img=fr.querySelector('img'); if(!img) return;
     var row=document.createElement('div'); row.className='thumbs';
@@ -1793,8 +1796,8 @@
     var btns=list.map(function(it,i){
       var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label',it[1]);
       if(it[2]) b.className=(i===0?'main on':'main');
-      b.style.backgroundImage='url("'+(it[2]?it[0]:it[0]+'&width=200')+'")';
-      b.dataset.src=it[2]?it[0]:it[0]+'&width=800';
+      b.style.backgroundImage='url("'+it[0]+'")';
+      b.dataset.src=it[0];
       b.addEventListener('click',function(){
         btns.forEach(function(x){x.classList.remove('on');}); b.classList.add('on');
         img.classList.toggle('extra',!it[2]); img.src=b.dataset.src; img.style.opacity=1;
@@ -1802,6 +1805,11 @@
       row.appendChild(b); return b;
     });
     fr.insertAdjacentElement('afterend',row);
+    var h=p.querySelector('h3'), ti=h?h.textContent.replace(/\s+/g,' ').trim():'';
+    if(p.dataset.variant!=='47283631063225'){
+      var n=document.createElement('p'); n.className='boxnote';
+      n.textContent=/Estelle (Studs? )?.*Set/.test(ti)&&/& Estelle/.test(ti)?NOTE_SET:NOTE_OTHER; row.insertAdjacentElement('afterend',n);
+    }
     p.querySelectorAll('.sw,.op').forEach(function(s){
       s.addEventListener('click',function(){
         if(!s.dataset.img) return;
