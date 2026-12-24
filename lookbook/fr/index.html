@@ -170,6 +170,17 @@ body.forpdf .dlbtn,body.forpdf .buy,body.forpdf .howbuy{display:none}
 .count{font-family:var(--display);font-style:italic;font-size:14px;color:var(--gold-soft);min-width:110px;text-align:center;font-variant-numeric:lining-nums}
 .hint{font-size:10.5px;letter-spacing:.08em;color:#8792A8;flex:none}
 @media (max-width:520px){.bar{gap:10px}.bar button{padding:9px 12px;font-size:11px}.count{min-width:80px}}
+/* slightly tighter spacing so nothing is cut off */
+.prose h2{margin:18px 0 8px;line-height:1.15}.prose p{margin-bottom:8px;font-size:13.5px;line-height:1.45}.prose .lede{font-size:15.5px;line-height:1.4}
+.toc li{padding:7px 0;line-height:1.25}.toc button{line-height:1.2;font-size:18px}.toc small{margin-top:1px}
+.mat{gap:12px 20px}.mat h3{line-height:1.2}.mat p{font-size:12.5px;line-height:1.4;margin:0}.facts{gap:6px}.facts div{font-size:12.5px;line-height:1.4}
+.opener .num{margin-top:36px}.opener .oart{height:150px}
+.kick{letter-spacing:.11em}.psub{letter-spacing:.09em}.copy{padding-top:10px}.desc{line-height:1.42;margin:6px 0 8px}
+.photos{height:204px}.prod.tight .photos{height:170px}.prod.tighter .photos{height:120px}
+.cover .tag{letter-spacing:.1em}.contact{gap:7px}.contact div{padding-top:7px}
+.prod .photos{margin-top:10px}.note{margin-top:5px}.contact .v{font-size:16px;line-height:1.3}.contact .v.sm{font-size:14.5px}.cover .frame{padding-top:14px;padding-bottom:10px}.cover .covpearl img{width:225px}.cover .tag{line-height:1.5!important}
+.row .opt{white-space:normal}.row .lead{min-width:8px}.row b,.row .buy{white-space:nowrap}
+.photos{height:194px}.prod.tight .photos{height:160px}.contact{gap:5px}.contact div{padding-top:5px}.contact .v{font-size:15px;line-height:1.2}
 </style>
 
 <div class="app">
@@ -222,7 +233,7 @@ const P = [
  art:{type:"studs",items:[{tint:"white",deco:"tristar",metal:"gold"},{tint:"tahitian",deco:"tristar",metal:"gold"},{tint:"white",deco:"tristar",metal:"gold",gem:"sapphire"}]}},
 {cat:"studs",name:"LYS",sub:"Clous perle",kick:"Perle de culture d’eau douce · Or ou argent sterling",
  desc:"Une perle d’eau douce lumineuse dans une monture épurée et raffinée, pour tous les jours comme pour les grandes occasions.",
- rows:[["Or",null,296,48271135310009],["Argent sterling",null,277,48139702730937]],
+ rows:[["Or",null,395,48271135310009],["Argent sterling",null,395,48139702730937]],
  art:{type:"studs",items:[{tint:"white",deco:"post",metal:"gold"},{tint:"white",deco:"post",metal:"silver"}]}},
 {cat:"studs",name:"Soleil",sub:"Clous perle halo",kick:"Perle de culture d’eau douce · Halo ÉCLAT · Argent",
  desc:"Une perle de culture d’eau douce rayonnante au centre, entourée d’un halo scintillant de pierres ÉCLAT.",
@@ -267,10 +278,10 @@ const P = [
  rows:[["Argent sterling",null,395,48974202798265]],art:{type:"drops",parts:["pearl:9","link","sq:4","sq:4.6","sq:5.2","link","tear:14"],tint:"white",hook:false}},
 {cat:"drops",name:"Selene",sub:"Boucles perle pendantes",kick:"Perle d’eau douce ronde · Serti carré ÉCLAT",
  desc:"Un serti carré de pierres ÉCLAT au-dessus d’une perle d’eau douce blanche et ronde.",
- rows:[["Blanc","Grande",347,47233147764921]],art:{type:"drops",parts:["square","link","pearl:18"],tint:"white",hook:false}},
+ rows:[["Blanc","Grande 11–12 mm",347,47233147764921]],art:{type:"drops",parts:["square","link","pearl:18"],tint:"white",hook:false}},
 {cat:"drops",name:"Aqua",sub:"Boucles perle goutte",kick:"Nouveau · Perle goutte AAAA, 8,5–9 mm · Quatre ÉCLAT",isNew:true,
  desc:"Une colonne de quatre pierres ÉCLAT scintillantes retenant une lumineuse perle d’eau douce en goutte. Légère, gracieuse et faite pour bouger.",
- rows:[["Perle blanche","8,5–9 mm",343,67842265317561],["Perle mauve-aubergine","8,5–9 mm",343,68151661166777]],art:{type:"drops",parts:["gem:5","gem:5","gem:5","gem:5","link","tear:16"],tint:"white",hook:false}},
+ rows:[["Perle blanche","8,5–9 mm",395,67842265317561],["Perle mauve-aubergine","8,5–9 mm",395,68151661166777]],art:{type:"drops",parts:["gem:5","gem:5","gem:5","gem:5","link","tear:16"],tint:"white",hook:false}},
 /* ---------- pendants ---------- */
 {cat:"pendants",name:"Éclair",sub:"Pendentif perle goutte",kick:"Perle d’eau douce goutte · Chaîne en argent sterling",
  desc:"Une perle d’eau douce en goutte sous trois pierres ÉCLAT en dégradé (tailles ronde, émeraude et poire), sur une fine chaîne en argent sterling.",
@@ -323,7 +334,7 @@ const P = [
 {"cat": "sets", "name": "Doublé Set", "sub": "Collier & bracelet", "kick": "Nouveau · Perles d’eau douce AAAA · Blanc ou Blanc & Argent", "isNew": true, "desc": "Le collier Doublé (43 cm + 6 cm ajustable) et son bracelet Doublé assorti, en argent sterling.", "rows": [["Blanc · Blanches", null, 850, 69549767000249], ["Blanc & Argent · Blanches & grises", null, 850, 69549767033017]], "note": "Séparément <em>940 ₪</em>", "art": {"type": "station"}},
 {cat:"sets",name:"Aqua Set",sub:"Collier &amp; boucles Aqua",kick:"Nouveau · Perles goutte · ÉCLAT",isNew:true,
  desc:"Le collier Aqua double goutte avec les boucles Aqua assorties, en perles blanches ou mauve-aubergine.",
- rows:[["Perles blanches",null,795,67842265383097],["Perles mauve-aubergine",null,795,68151661297849]],note:"Séparément <em>938 ₪</em>",
+ rows:[["Perles blanches",null,795,67842265383097],["Perles mauve-aubergine",null,795,68151661297849]],note:"Séparément <em>990 ₪</em>",
  art:{type:"set",pend:["gem:5","link","tear:14"],ear:{type:"studs",deco:"post"},tint:"white",metal:"silver"}},
 {cat:"sets",name:"Aqua & Vivienne",sub:"Collier &amp; clous perle",kick:"Nouveau · Perles blanches",isNew:true,
  desc:"Le collier Aqua avec les clous perle blanche Vivienne, Bijou (7–8 mm). Fluide au décolleté, pur à l’oreille.",
@@ -345,7 +356,7 @@ const P = [
 {cat:"lumiere",name:"El Dorado",sub:"Clous moissanite · 2 ct",kick:"LUMIÈRE · Moissanite · Argent sterling",
  desc:"Une moissanite ronde taille brillant d’un carat à chaque oreille (2 carats la paire), sertie haut sur six griffes classiques.",
  rows:[["Argent sterling","2 ct au total",395,67710415339705]],art:{type:"mstuds",r:40}},
-{"cat": "lumiere", "name": "Coronado", "sub": "Clous moissanite · 2 ct", "kick": "Nouveau · LUMIÈRE · Moissanite · Argent sterling", "isNew": true, "desc": "Un solitaire radieux couronné de lumière : une moissanite ronde taille brillant d’un carat à chaque oreille (2 carats la paire), sertie sur six griffes en couronne, fermoir poussoir en argent sterling.", "rows": [["Argent sterling", "2 ct au total", 295, 69023573737657]], "art": {"type": "mstuds", "r": 40}},
+{"cat": "lumiere", "name": "Coronado", "sub": "Clous moissanite · 2 ct", "kick": "Nouveau · LUMIÈRE · Moissanite · Argent sterling", "isNew": true, "desc": "Un solitaire radieux couronné de lumière : une moissanite ronde taille brillant d’un carat à chaque oreille (2 carats la paire), sertie sur six griffes en couronne, fermoir poussoir en argent sterling.", "rows": [["Argent sterling", "2 ct au total", 395, 69023573737657]], "art": {"type": "mstuds", "r": 40}},
 {cat:"lumiere",name:"Silverado",sub:"Pendants moissanite · 2 ct",kick:"LUMIÈRE · Moissanite · Argent sterling",
  desc:"Une moissanite ronde taille brillant d’un carat à chaque oreille (2 carats la paire), sertie sur six griffes, sur crochets en argent sterling.",
  rows:[["Argent sterling","2 ct au total",347,67710415405241]],art:{type:"drops",parts:["hook","link","facet:18"],tint:"white"}},
@@ -657,7 +668,7 @@ pages.push(i=>`<div class="page prose"><div class="run"><span>Commander</span><s
    <div><span class="k">Horaires</span><span class="v sm">Du dimanche au jeudi, 9 h – 18 h</span></div>
   </div>
   <p class="note" style="margin-top:14px">Livraison offerte dès 500 ₪ · Certificat d’authenticité · Écrin lumineux · Garantie 12 mois</p>
-  <p class="fine">Prix en shekels israéliens (₪), en vigueur au 23 décembre 2026.</p>
+  <p class="fine">Prix en shekels israéliens (₪), en vigueur au 24 décembre 2026.</p>
   <div class="folio">${i}</div></div>`);
 pages.push(()=>`<div class="page cover"><div class="frame" style="justify-content:center;gap:14px">
   <img class="logo back" src="../photos/logo.png" alt="Maison Perle · Timeless Pearls">

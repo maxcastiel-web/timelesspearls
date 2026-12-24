@@ -170,6 +170,16 @@ body.forpdf .dlbtn,body.forpdf .buy,body.forpdf .howbuy{display:none}
 .count{font-family:var(--display);font-style:italic;font-size:14px;color:var(--gold-soft);min-width:110px;text-align:center;font-variant-numeric:lining-nums}
 .hint{font-size:10.5px;letter-spacing:.08em;color:#8792A8;flex:none}
 @media (max-width:520px){.bar{gap:10px}.bar button{padding:9px 12px;font-size:11px}.count{min-width:80px}}
+/* slightly tighter spacing so nothing is cut off */
+.prose h2{margin:18px 0 8px;line-height:1.15}.prose p{margin-bottom:8px;font-size:13.5px;line-height:1.45}.prose .lede{font-size:15.5px;line-height:1.4}
+.toc li{padding:7px 0;line-height:1.25}.toc button{line-height:1.2;font-size:18px}.toc small{margin-top:1px}
+.mat{gap:12px 20px}.mat h3{line-height:1.2}.mat p{font-size:12.5px;line-height:1.4;margin:0}.facts{gap:6px}.facts div{font-size:12.5px;line-height:1.4}
+.opener .num{margin-top:36px}.opener .oart{height:150px}
+.kick{letter-spacing:.11em}.psub{letter-spacing:.09em}.copy{padding-top:10px}.desc{line-height:1.42;margin:6px 0 8px}
+.photos{height:204px}.prod.tight .photos{height:170px}.prod.tighter .photos{height:120px}
+.cover .tag{letter-spacing:.1em}.contact{gap:7px}.contact div{padding-top:7px}
+.prod .photos{margin-top:10px}.note{margin-top:5px}.contact .v{font-size:16px;line-height:1.3}.contact .v.sm{font-size:14.5px}.cover .frame{padding-top:14px;padding-bottom:10px}.cover .covpearl img{width:225px}.cover .tag{line-height:1.5!important}
+.row .opt{white-space:normal}.row .lead{min-width:8px}.row b,.row .buy{white-space:nowrap}
 </style>
 
 <div class="app">
@@ -222,7 +232,7 @@ const P = [
  art:{type:"studs",items:[{tint:"white",deco:"tristar",metal:"gold"},{tint:"tahitian",deco:"tristar",metal:"gold"},{tint:"white",deco:"tristar",metal:"gold",gem:"sapphire"}]}},
 {cat:"studs",name:"LYS",sub:"Pearl Stud Earrings",kick:"Freshwater cultured pearl · Gold or sterling silver",
  desc:"A luminous freshwater pearl in a clean, refined setting, for every day and special occasions.",
- rows:[["Gold",null,296,48271135310009],["Sterling silver",null,277,48139702730937]],
+ rows:[["Gold",null,395,48271135310009],["Sterling silver",null,395,48139702730937]],
  art:{type:"studs",items:[{tint:"white",deco:"post",metal:"gold"},{tint:"white",deco:"post",metal:"silver"}]}},
 {cat:"studs",name:"Soleil",sub:"Pearl Halo Stud Earrings",kick:"Freshwater cultured pearl · ÉCLAT halo · Silver",
  desc:"A radiant freshwater cultured pearl at the centre, framed by a shimmering halo of ÉCLAT gemstones.",
@@ -267,10 +277,10 @@ const P = [
  rows:[["Sterling silver",null,395,48974202798265]],art:{type:"drops",parts:["pearl:9","link","sq:4","sq:4.6","sq:5.2","link","tear:14"],tint:"white",hook:false}},
 {cat:"drops",name:"Selene",sub:"Pearl Drop Earrings",kick:"Round freshwater pearl · ÉCLAT square setting",
  desc:"A square setting of ÉCLAT gemstones above a round white freshwater pearl.",
- rows:[["White","Grande",347,47233147764921]],art:{type:"drops",parts:["square","link","pearl:18"],tint:"white",hook:false}},
+ rows:[["White","Grande 11–12 mm",347,47233147764921]],art:{type:"drops",parts:["square","link","pearl:18"],tint:"white",hook:false}},
 {cat:"drops",name:"Aqua",sub:"Teardrop Pearl Earrings",kick:"New · AAAA teardrop pearl, 8.5–9 mm · Four ÉCLAT",isNew:true,
  desc:"A column of four sparkling ÉCLAT gemstones holding a lustrous freshwater teardrop pearl. Light, graceful and made to move.",
- rows:[["White pearl","8.5–9 mm",343,67842265317561],["Mauve-Aubergine pearl","8.5–9 mm",343,68151661166777]],art:{type:"drops",parts:["gem:5","gem:5","gem:5","gem:5","link","tear:16"],tint:"white",hook:false}},
+ rows:[["White pearl","8.5–9 mm",395,67842265317561],["Mauve-Aubergine pearl","8.5–9 mm",395,68151661166777]],art:{type:"drops",parts:["gem:5","gem:5","gem:5","gem:5","link","tear:16"],tint:"white",hook:false}},
 /* ---------- pendants ---------- */
 {cat:"pendants",name:"Éclair",sub:"Teardrop Pearl Pendant",kick:"Teardrop freshwater pearl · Sterling silver chain",
  desc:"A teardrop freshwater pearl beneath three graduated ÉCLAT gemstones (round, emerald and pear cut) on a fine sterling silver chain.",
@@ -323,7 +333,7 @@ const P = [
 {"cat": "sets", "name": "Doublé Set", "sub": "Necklace & Bracelet", "kick": "New · AAAA freshwater pearls · Blanc or Blanc & Argent", "isNew": true, "desc": "The Doublé necklace (43 cm + 6 cm adjustable) with its matching Doublé bracelet, in sterling silver.", "rows": [["Blanc · White", null, 850, 69549767000249], ["Blanc & Argent · White & grey", null, 850, 69549767033017]], "note": "Separately <em>₪940</em>", "art": {"type": "station"}},
 {cat:"sets",name:"Aqua Set",sub:"Necklace & Aqua Earrings",kick:"New · Teardrop pearls · ÉCLAT",isNew:true,
  desc:"The Aqua double teardrop necklace with the matching Aqua teardrop earrings, in white or mauve-aubergine pearls.",
- rows:[["White pearls",null,795,67842265383097],["Mauve-Aubergine pearls",null,795,68151661297849]],note:"Separately <em>₪938</em>",
+ rows:[["White pearls",null,795,67842265383097],["Mauve-Aubergine pearls",null,795,68151661297849]],note:"Separately <em>₪990</em>",
  art:{type:"set",pend:["gem:5","link","tear:14"],ear:{type:"studs",deco:"post"},tint:"white",metal:"silver"}},
 {cat:"sets",name:"Aqua & Vivienne",sub:"Necklace & Pearl Studs",kick:"New · White pearls",isNew:true,
  desc:"The Aqua necklace with classic Vivienne white pearl studs, Bijou (7–8 mm). Fluid at the neckline, pure at the ear.",
@@ -345,7 +355,7 @@ const P = [
 {cat:"lumiere",name:"El Dorado",sub:"Moissanite Stud Earrings · 2 ct",kick:"LUMIÈRE · Moissanite · Sterling silver",
  desc:"A 1-carat round brilliant moissanite in each earring (2 carats the pair), held high in a classic six-prong setting.",
  rows:[["Sterling silver","2 ct total",395,67710415339705]],art:{type:"mstuds",r:40}},
-{"cat": "lumiere", "name": "Coronado", "sub": "Moissanite Stud Earrings · 2 ct", "kick": "New · LUMIÈRE · Moissanite · Sterling silver", "isNew": true, "desc": "A radiant solitaire crowned in light: a 1-carat round brilliant moissanite in each earring (2 carats the pair), in a six-prong full crown setting with a sterling silver pushback.", "rows": [["Sterling silver", "2 ct total", 295, 69023573737657]], "art": {"type": "mstuds", "r": 40}},
+{"cat": "lumiere", "name": "Coronado", "sub": "Moissanite Stud Earrings · 2 ct", "kick": "New · LUMIÈRE · Moissanite · Sterling silver", "isNew": true, "desc": "A radiant solitaire crowned in light: a 1-carat round brilliant moissanite in each earring (2 carats the pair), in a six-prong full crown setting with a sterling silver pushback.", "rows": [["Sterling silver", "2 ct total", 395, 69023573737657]], "art": {"type": "mstuds", "r": 40}},
 {cat:"lumiere",name:"Silverado",sub:"Moissanite Dangle Earrings · 2 ct",kick:"LUMIÈRE · Moissanite · Sterling silver",
  desc:"A 1-carat round brilliant moissanite in each earring (2 carats the pair) in a six-prong setting, on sterling silver hooks.",
  rows:[["Sterling silver","2 ct total",347,67710415405241]],art:{type:"drops",parts:["hook","link","facet:18"],tint:"white"}},
@@ -657,7 +667,7 @@ pages.push(i=>`<div class="page prose"><div class="run"><span>How to Order</span
    <div><span class="k">Hours</span><span class="v sm">Sunday – Thursday, 9:00 – 18:00</span></div>
   </div>
   <p class="note" style="margin-top:14px">Free delivery over ₪500 · Certificate of authenticity · Illuminated gift box · 12-month warranty</p>
-  <p class="fine">Prices in Israeli shekels (₪), correct as of 23 December 2026.</p>
+  <p class="fine">Prices in Israeli shekels (₪), correct as of 24 December 2026.</p>
   <div class="folio">${i}</div></div>`);
 pages.push(()=>`<div class="page cover"><div class="frame" style="justify-content:center;gap:14px">
   <img class="logo back" src="photos/logo.png" alt="Maison Perle · Timeless Pearls">
