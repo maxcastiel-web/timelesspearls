@@ -926,6 +926,21 @@
             <div class="cmsg" role="status"></div>
           </details>
         </article>
+        <article class="product" data-nopearl="1" data-variant="69203977207993" data-cat="best necklaces">
+          <div class="frame"><span class="tag">New</span><img src="images/celestine-necklace-silver.jpg" alt="Celestine necklace with nine flat ÉCLAT pavé sparkle balls"></div>
+          <h3>Celestine ÉCLAT Station Necklace</h3>
+          <div class="meta">Nine flat, sparkling ÉCLAT pavé balls (cubic zirconia) on a fine S925 sterling silver chain · Sterling silver or rose gold · Length: 43 cm + 5 cm adjustable · heart charm at the clasp</div>
+          <div class="price" data-price="295">₪295</div>
+          <div class="swatches">
+            <button class="sw on" style="--c:#c9c9ce" data-variant="69203977207993" data-img="images/celestine-necklace-silver.jpg" aria-label="Silver"></button>
+            <button class="sw" style="--c:#d9a08a" data-variant="69203977240761" data-img="images/celestine-necklace-rose-gold.jpg" aria-label="Rose Gold"></button>
+          </div>
+          <button class="btn solid add" type="button">Add to Cart</button>
+          <details class="ctab"><summary>Enter discount coupon for best price</summary>
+            <form class="cform"><input type="text" placeholder="Coupon code" aria-label="Coupon code" autocapitalize="characters"><button type="submit">Apply</button></form>
+            <div class="cmsg" role="status"></div>
+          </details>
+        </article>
         <article class="product" data-variant="67842265350329" data-cat="best necklaces">
           <div class="frame"><span class="tag">New</span><img src="images/aqua-necklace-white.jpg" alt="Aqua double teardrop pearl necklace with white freshwater pearls and ÉCLAT sliding helix"></div>
           <h3>Aqua Double Teardrop Pearl Necklace</h3>
@@ -1978,7 +1993,7 @@
     var d=document.getElementById('tp-sgd');
     var ico='<svg aria-hidden="true" width="26" height="14" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="3" cy="9" r="2.4"/><circle cx="10" cy="8" r="3.4"/><circle cx="19.5" cy="7" r="5.4"/></svg>';
     document.querySelectorAll('.product').forEach(function(p){
-      if((' '+(p.dataset.cat||'')+' ').indexOf(' moissanite ')>-1) return;
+      if(p.dataset.nopearl||(' '+(p.dataset.cat||'')+' ').indexOf(' moissanite ')>-1) return;
       var add=p.querySelector('.add'); if(!add) return;
       var b=document.createElement('button'); b.type='button'; b.className='tp-sg'; b.setAttribute('aria-haspopup','dialog');
       b.innerHTML=ico+'<span>Pearl Size Guide</span>';
