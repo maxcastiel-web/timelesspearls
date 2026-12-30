@@ -398,7 +398,7 @@
 </head>
 <body>
 
-<div class="announce"><b>25% off</b> with your partner code · <b>Free delivery</b> in Israel on every order until 31 December</div>
+<div class="announce"><b>25% off</b> with your partner code · <b>Free delivery</b> <span data-dec>in Israel on every order until 31 December</span><span data-jan hidden>in Israel on orders of ₪500 or more</span></div>
 
 <header>
   <nav class="wrap top">
@@ -1623,7 +1623,7 @@
           <summary>Shipping &amp; delivery</summary>
           <div class="body">
             <ul>
-              <li><strong>December:</strong> free delivery in Israel on every order until 31 December</li>
+              <li data-dec><strong>December:</strong> free delivery in Israel on every order until 31 December</li>
               <li>Delivery anywhere in Israel: <strong>₪29</strong></li>
               <li><strong>Free delivery</strong> on orders of ₪500 or more</li>
               <li>International delivery: flat ₪129</li>
@@ -2005,5 +2005,12 @@
   if(typeof applyAll==='function') applyAll();
 </script>
 <script src="i18n/i18n.js"></script>
+<script>
+/* December free delivery ends 31 Dec 2026 23:59 Israel time, then the ₪500 rule shows */
+(function(){var end=1798754400000;function swap(){if(Date.now()<end)return;
+document.querySelectorAll('[data-dec]').forEach(function(e){e.hidden=true;});
+document.querySelectorAll('[data-jan]').forEach(function(e){e.hidden=false;});}
+swap();if(end>Date.now()&&end-Date.now()<2e9)setTimeout(swap,end-Date.now()+500);})();
+</script>
 </body>
 </html>
